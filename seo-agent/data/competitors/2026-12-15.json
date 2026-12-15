@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-15",
+  "competitors": [
+    {
+      "name": "Synergy",
+      "homepage_analysis": {
+        "error": "HTTP 403"
+      },
+      "recent_urls": [],
+      "recent_count": 0
+    },
+    {
+      "name": "Distant-college (НСПК)",
+      "homepage_analysis": {
+        "url": "https://distant-college.ru/",
+        "status": 200,
+        "title": "Проверка браузера",
+        "h1": "Проверяем, что вы не робот",
+        "h2_count": 0,
+        "h2_examples": [],
+        "img_count": 0,
+        "links_count": 0,
+        "json_ld_types": [],
+        "word_count": 28
+      },
+      "recent_urls": [
+        "https://distant-college.ru/news/esli-propadaet-motivaciya-k-uchebe-kak-podderzhat-sebya-i-dvigatsya-dalshe",
+        "https://distant-college.ru/news/motivaciya-bez-davleniya-kak-ne-otbit-u-rebenka-zhelanie-zanimatsya-sportom",
+        "https://distant-college.ru/news/dopolnitelnyj-nabor-v-kolledzhi",
+        "https://distant-college.ru/news/rozygrysh-v-razgare-uspejte-pouchastvovat",
+        "https://distant-college.ru/news/mozhno-li-sejchas-postupit-v-kolledzh",
+        "https://distant-college.ru/news/nedobor-v-kolledzhi-kak-najti-svobodnye-mesta",
+        "https://distant-college.ru/news/pyat-prichin-potoropitsya-s-postupleniem-v-priemnuyu-kampaniyu-2024",
+        "https://distant-college.ru/news/postuplenie-detej-uchastnikov-svo-v-kolledzh",
+        "https://distant-college.ru/news/kak-vybrat-kolledzh-dlya-postupleniya",
+        "https://distant-college.ru/news/ucheba-posle-30-let-vozmozhno-udobno-dostupno",
+        "https://distant-college.ru/news/top-5-pedagogicheskih-kolledzhej-kuda-mozhno-postupit-posle-9-klassa",
+        "https://distant-college.ru/news/stat-detskim-psihologom-pochemu-eto-realno-v-lyubom-vozraste-dazhe-esli-net-ege",
+        "https://distant-college.ru/news/mozhno-li-postupit-v-kolledzh-v-oktyabre",
+        "https://distant-college.ru/news/vuz-ogranichivaet-kolichestvo-mest-chto-delat-za-kachestvennym-obrazovaniem-v-kolledzh",
+        "https://distant-college.ru/news/esli-rebenok-ne-sdal-oge-chto-delat",
+        "https://distant-college.ru/news/kak-perevestis-v-drugoj-kolledzh",
+        "https://distant-college.ru/news/stydno-li-uchitsya-v-kolledzhe-pyat-interesnyh-faktov-kotorye-izmenyat-vashe-mnenie-ob-spo",
+        "https://distant-college.ru/news/5-riskov-pozdnego-postupleniya-chto-vy-teryaete-poka-somnevaetes",
+        "https://distant-college.ru/news/mozhno-li-postupit-v-kolledzh-zimoj-v-dekabre",
+        "https://distant-college.ru/news/kak-stat-defektologom-bez-ege-pervyj-shag-nspk-vtoroj-vuz",
+        "https://distant-college.ru/news/svoj-temp-i-zhivaya-podderzhka-novye-otzyvy-nashih-studentov",
+        "https://distant-college.ru/news/top-4-specialnostej-nspk-v-2024-godu",
+        "https://distant-college.ru/news/kak-podderzhat-podrostka-kotoryj-uchitsya-distancionno",
+        "https://distant-college.ru/news/pokupku-mozhno-otlozhit-postuplenie-ne-vsegda",
+        "https://distant-college.ru/news/kak-podgotovitsya-k-perehodu-v-kolledzh",
+        "https://distant-college.ru/news/dalshe-tolko-dorozhe-uspejte-postupit-po-cenam-2026-goda",
+        "https://distant-college.ru/news/postupit-bez-ege-i-konkursa-eshe-ne-pozdno-v-2024-godu",
+        "https://distant-college.ru/news/pochemu-deti-propuskayut-uroki-fizkultury-no-begut-v-sportivnye-sekcii",
+        "https://distant-college.ru/news/dogovor-v-dekabre-shans-vyigrat-do-30-000-rublej",
+        "https://distant-college.ru/news/vozmut-li-v-kolledzh-v-noyabre-da-esli-eto-nspk"
+      ],
+      "recent_count": 100
+    },
+    {
+      "name": "NIIDPO",
+      "homepage_analysis": {
+        "url": "https://niidpo.ru/",
+        "status": 200,
+        "title": "Проверка браузера",
+        "h1": "Проверяем, что вы не робот",
+        "h2_count": 0,
+        "h2_examples": [],
+        "img_count": 0,
+        "links_count": 0,
+        "json_ld_types": [],
+        "word_count": 28
+      },
+      "recent_urls": [],
+      "recent_count": 0
+    },
+    {
+      "name": "VuzoPedia SPO",
+      "homepage_analysis": {
+        "error": "HTTP 403"
+      },
+      "recent_urls": [],
+      "recent_count": 0
+    }
+  ]
+}
